@@ -1,0 +1,15 @@
+# PowrX local SHA-256 intelligence list
+# One entry per line:  <sha256>	malicious|trusted	<label>
+# Lines starting with # and blank lines are ignored.
+#
+# Copy this file to one of these locations and rename it to `hashes.txt`:
+#   Windows : %LOCALAPPDATA%\PowrX\hashes.txt
+#   Portable: next to PowrX.exe
+#   Override: set the POWRX_HASHES environment variable to an explicit path
+#
+# The built-in EICAR test-file digest is always active and does not need an entry here.
+# Duplicate digests are allowed; the last line wins and is marked as an override.
+#
+# Examples (replace these placeholder digests with real SHA-256 values):
+# 0000000000000000000000000000000000000000000000000000000000000000	malicious	Example blocked sample
+# 1111111111111111111111111111111111111111111111111111111111111111	trusted	Example trusted installer

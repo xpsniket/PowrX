@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="PowrX">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A0E12"/>
+      <stop offset="1" stop-color="#11171D"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8CB7DA"/>
+      <stop offset="1" stop-color="#8BD1A4"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="28" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1198" height="298" rx="27" fill="none" stroke="#1A232C" stroke-width="2"/>
+  <g transform="translate(92 150)">
+    <rect x="-74" y="-74" width="148" height="148" rx="34" fill="#11171D" stroke="#3A4856" stroke-width="3"/>
+    <circle r="45" fill="none" stroke="#E8EDF1" stroke-width="8"/>
+    <circle r="13" fill="#8CB7DA"/>
+    <g stroke="#E8EDF1" stroke-width="7" stroke-linecap="round">
+      <line x1="17" y1="-17" x2="42" y2="-42"/>
+      <line x1="17" y1="17" x2="42" y2="42"/>
+      <line x1="-17" y1="-17" x2="-42" y2="-42"/>
+      <line x1="-17" y1="17" x2="-42" y2="42"/>
+    </g>
+  </g>
+  <text x="228" y="164" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="116" font-weight="700" fill="#E8EDF1" letter-spacing="1">PowrX</text>
+  <text x="232" y="212" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="24" font-weight="500" fill="#8A97A3" letter-spacing="3">LOCAL · PROCESS-ISOLATED · EXPLAINABLE FILE ANALYSIS</text>
+  <rect x="232" y="236" width="280" height="7" rx="3.5" fill="url(#accent)"/>
+  <text x="1100" y="66" text-anchor="end" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="18" fill="#5C6874" letter-spacing="2">STATIC ANALYSIS ONLY</text>
+</svg>
