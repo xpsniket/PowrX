@@ -271,27 +271,30 @@ fn workflow_steps(ui: &mut Ui) {
                 .rounding(Rounding::same(12.0))
                 .inner_margin(Margin::same(18.0))
                 .show(ui, |ui| {
-                    ui.set_width(inner_w);
-                    ui.label(
-                        RichText::new(num)
-                            .font(theme::mono_medium(11.0))
-                            .color(theme::INFO),
-                    );
-                    ui.add_space(6.0);
-                    ui.label(
-                        RichText::new(title)
-                            .font(theme::semibold(14.0))
-                            .color(theme::TEXT),
-                    );
-                    ui.add_space(4.0);
-                    ui.add(
-                        Label::new(
-                            RichText::new(body)
-                                .font(theme::regular(12.5))
-                                .color(theme::MUTED),
-                        )
-                        .wrap(),
-                    );
+                    ui.vertical(|ui| {
+                        ui.set_width(inner_w);
+                        ui.set_min_height(118.0);
+                        ui.label(
+                            RichText::new(num)
+                                .font(theme::mono_medium(11.0))
+                                .color(theme::INFO),
+                        );
+                        ui.add_space(6.0);
+                        ui.label(
+                            RichText::new(title)
+                                .font(theme::semibold(14.0))
+                                .color(theme::TEXT),
+                        );
+                        ui.add_space(6.0);
+                        ui.add(
+                            Label::new(
+                                RichText::new(body)
+                                    .font(theme::regular(12.5))
+                                    .color(theme::MUTED),
+                            )
+                            .wrap(),
+                        );
+                    });
                 });
         }
     });
