@@ -11,7 +11,7 @@
 
 <p align="center">
   <strong>PowrX</strong> is a local, process-isolated, explainable file threat analyzer for Windows.<br>
-  It inspects files statically — without ever executing them — and shows exactly why a verdict was reached.
+  It inspects files statically - without ever executing them - and shows exactly why a verdict was reached.
 </p>
 
 ---
@@ -53,7 +53,7 @@ PowrX is a static analyzer, not an antivirus replacement. It does not execute sa
 
 ## Features
 
-- **Desktop GUI** built with Rust and `egui` — drag and drop a file, or pick one from the file dialog.
+- **Desktop GUI** built with Rust and `egui` - drag and drop a file, or pick one from the file dialog.
 - **Headless CLI** with machine-readable `--json` output for automation and pipelines.
 - **Static analysis engine** covering:
   - Native executables: PE, ELF and Mach-O structure, section permissions, entropy, packer indicators, overlays and embedded executables.
@@ -120,9 +120,9 @@ No runtime, installer or external dependency is required. The executable is stat
 2. Drop a file onto the scan panel, or click the panel to choose a file.
 3. Watch the worker progress. Press `Esc` or **Cancel scan** to terminate the job at any time.
 4. Review the result:
-   - **Findings** — each rule that matched, its severity, weight, explanation and byte-level evidence.
-   - **Coverage** — raw-byte statistics, every inspected view and any coverage caveats.
-   - **Job receipt** — worker identity, cleanup status and the enforced / not-enforced boundary lists.
+   - **Findings** - each rule that matched, its severity, weight, explanation and byte-level evidence.
+   - **Coverage** - raw-byte statistics, every inspected view and any coverage caveats.
+   - **Job receipt** - worker identity, cleanup status and the enforced / not-enforced boundary lists.
 5. Explore **Sandbox** for limits and hash-list state, and **Detections** for the complete rule catalog.
 
 ---
